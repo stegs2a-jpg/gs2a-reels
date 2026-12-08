@@ -10,5 +10,5 @@ GS2A، مرحبا بكم !
 
 #GS2A #Marrakech #PompageSolaire #EnergieSolaire #Piscine #Irrigation #Maroc #PanneauxSolaires #KSD #Tormac
 
-Logo de fin écrit en texte (GS2A) : envoyer le logo GS en PNG transparent pour le remplacer.
+Logo de fin : logo GS officiel (logo_gs.jpg).
 Musique : music.wav de gs2a-video/solar.
