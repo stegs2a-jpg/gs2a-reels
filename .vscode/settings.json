@@ -1,0 +1,11 @@
+{
+  "peacock.color": "#f29a1f",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#f29a1f",
+    "titleBar.activeForeground": "#ffffff",
+    "activityBar.background": "#f29a1f",
+    "statusBar.background": "#f29a1f"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true
+}
